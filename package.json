@@ -1,0 +1,106 @@
+{
+  "name": "voxelia",
+  "productName": "Voxelia",
+  "version": "1.0.0",
+  "description": "A blocky voxel survival sandbox in a single HTML file. Infinite worlds, caves, crafting, TNT.",
+  "main": "electron/main.js",
+  "author": "Sehzad",
+  "license": "MIT",
+  "homepage": "https://github.com/sehzad17silent-bot/voxelia",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sehzad17silent-bot/voxelia.git"
+  },
+  "keywords": [
+    "voxel",
+    "game",
+    "sandbox",
+    "threejs",
+    "webgl",
+    "electron",
+    "survival",
+    "crafting",
+    "single-file"
+  ],
+  "scripts": {
+    "start": "electron .",
+    "serve": "npx --yes http-server -c-1 -p 8080 .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win",
+    "dist:mac": "electron-builder --mac",
+    "dist:linux": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "io.github.sehzad17silent.voxelia",
+    "productName": "Voxelia",
+    "copyright": "Copyright (c) 2026 Sehzad",
+    "files": [
+      "index.html",
+      "vendor/**/*",
+      "electron/**/*",
+      "build/icon.png"
+    ],
+    "directories": {
+      "buildResources": "build",
+      "output": "dist"
+    },
+    "artifactName": "${productName}-${version}-${os}-${arch}.${ext}",
+    "mac": {
+      "category": "public.app-category.games",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        }
+      ]
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "${productName}-${version}-portable.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Voxelia"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Game",
+      "maintainer": "Sehzad",
+      "synopsis": "Blocky voxel survival sandbox",
+      "syncDesktopName": true
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "releaseType": "release"
+      }
+    ]
+  },
+  "desktopName": "voxelia.desktop"
+}
