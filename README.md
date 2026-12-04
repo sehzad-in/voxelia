@@ -7,8 +7,8 @@
 A blocky survival sandbox that runs in your browser — infinite worlds, caves, ores, crafting, smelting, mobs, day/night and TNT.<br>
 No install, no account, no engine. Just open it and play.
 
-[![Play in browser](https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-in%20your%20browser-66a83e?style=for-the-badge)](https://sehzad17silent-bot.github.io/voxelia/)
-[![Download](https://img.shields.io/badge/DOWNLOAD-Windows%20%7C%20Mac%20%7C%20Linux-6f6f6f?style=for-the-badge)](https://github.com/sehzad17silent-bot/voxelia/releases/latest)
+[![Play in browser](https://img.shields.io/badge/%E2%96%B6%20PLAY%20NOW-in%20your%20browser-66a83e?style=for-the-badge)](https://sehzad-in.github.io/voxelia/)
+[![Download](https://img.shields.io/badge/DOWNLOAD-Windows%20%7C%20Mac%20%7C%20Linux-6f6f6f?style=for-the-badge)](https://github.com/sehzad-in/voxelia/releases/latest)
 
 ![Single file](https://img.shields.io/badge/game-1%20HTML%20file-ffff55?labelColor=2b1d12)
 ![Size](https://img.shields.io/badge/code-~800%20lines-ffff55?labelColor=2b1d12)
@@ -61,11 +61,11 @@ Built with Claude as my technical cofounder.
 Every world is a seed. Press **Esc → Copy World Link** and anyone who opens it spawns in the exact same world:
 
 ```
-https://sehzad17silent-bot.github.io/voxelia/?seed=voxelia
-https://sehzad17silent-bot.github.io/voxelia/?seed=lava&mode=c
+https://sehzad-in.github.io/voxelia/?seed=voxelia
+https://sehzad-in.github.io/voxelia/?seed=lava&mode=c
 ```
 
-Found a crazy seed? Drop it in [Discussions](https://github.com/sehzad17silent-bot/voxelia/discussions) or the issues with a screenshot (**F2**).
+Found a crazy seed? Drop it in [Discussions](https://github.com/sehzad-in/voxelia/discussions) or the issues with a screenshot (**F2**).
 
 <img src="assets/screenshot-share.png" alt="An F2 screenshot with the Voxelia watermark" width="640">
 
@@ -92,7 +92,7 @@ If your browser blocks mouse capture, just drag with the left mouse button (or u
 
 ## Download the desktop app
 
-Grab the latest build from **[Releases](https://github.com/sehzad17silent-bot/voxelia/releases/latest)**:
+Grab the latest build from **[Releases](https://github.com/sehzad-in/voxelia/releases/latest)**:
 
 | Platform | File |
 |---|---|
@@ -112,7 +112,7 @@ It's the exact same game, fully offline, with the Voxelia icon, fullscreen on F1
 It's one HTML file — you don't need to build anything:
 
 ```bash
-git clone https://github.com/sehzad17silent-bot/voxelia.git
+git clone https://github.com/sehzad-in/voxelia.git
 cd voxelia
 # open index.html in your browser, or serve it:
 npx http-server -p 8080 .

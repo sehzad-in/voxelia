@@ -7,7 +7,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 30 9 16 16 2 9z' fill='%2366a83e'/%3E%3Cpath d='M2 9 16 16v14L2 23z' fill='%23866043'/%3E%3Cpath d='M30 9 16 16v14l14-7z' fill='%235e4230'/%3E%3Cpath d='M2 9 16 16 30 9v4l-14 7L2 13z' fill='%234e8a2f'/%3E%3Cpath d='M16 2 30 9 16 16 2 9z' fill='none' stroke='%23000' stroke-opacity='.35'/%3E%3C/svg%3E">
 <meta name="description" content="Voxelia: a blocky voxel survival sandbox that runs in your browser. Infinite worlds, caves, crafting, TNT. One HTML file, no install.">
 <link rel="apple-touch-icon" href="build/icon.png">
-<meta property="og:title" content="Voxelia: infinite blocks in one HTML file"><meta property="og:description" content="Mine, craft, survive the night. Runs in your browser, no install."><meta property="og:image" content="https://sehzad17silent-bot.github.io/voxelia/assets/social.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Voxelia: infinite blocks in one HTML file"><meta property="og:description" content="Mine, craft, survive the night. Runs in your browser, no install."><meta property="og:image" content="https://sehzad-in.github.io/voxelia/assets/social.png"><meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:100%;height:100%;overflow:hidden;background:#000;color:#fff;font-family:"Lucida Console",Monaco,"Courier New",monospace;user-select:none;-webkit-user-select:none}
@@ -755,7 +755,7 @@ $('bNew').onclick=()=>startGame(null);$('bCont').onclick=()=>{const s=loadSave()
 $('bResume').onclick=closePause;$('bSave').onclick=()=>save(false);$('bQuit').onclick=quitToTitle;$('bQuit2').onclick=quitToTitle;$('bRespawn').onclick=respawn;
 addEventListener('beforeunload',()=>{if(running)save(true);});
 // ================= share: seed links + screenshots =================
-const SITE='https://sehzad17silent-bot.github.io/voxelia/';let shotReq=false,shotTO=0,linkSeed=null;
+const SITE='https://sehzad-in.github.io/voxelia/';let shotReq=false,shotTO=0,linkSeed=null;
 function shareURL(){let base=SITE;try{if(/^https?:$/.test(location.protocol)&&!/claude|localhost|127\.0/.test(location.hostname))base=location.origin+location.pathname;}catch(e){}return base+'?seed='+encodeURIComponent(seedStr)+(mode=='c'?'&mode=c':'');}
 $('bShare').onclick=()=>{const u=shareURL(),o=$('shareOut');o.value=u;o.classList.remove('hide');o.focus();o.select();
  const ok=()=>{$('shareMsg').textContent='Link copied. Anyone who opens it gets this exact world.';};

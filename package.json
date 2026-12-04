@@ -1,15 +1,15 @@
 {
   "name": "voxelia",
   "productName": "Voxelia",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A blocky voxel survival sandbox in a single HTML file. Infinite worlds, caves, crafting, TNT.",
   "main": "electron/main.js",
   "author": "Sehzad",
   "license": "MIT",
-  "homepage": "https://github.com/sehzad17silent-bot/voxelia",
+  "homepage": "https://github.com/sehzad-in/voxelia",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sehzad17silent-bot/voxelia.git"
+    "url": "https://github.com/sehzad-in/voxelia.git"
   },
   "keywords": [
     "voxel",
@@ -35,7 +35,7 @@
     "electron-builder": "^26.18.0"
   },
   "build": {
-    "appId": "io.github.sehzad17silent.voxelia",
+    "appId": "io.github.sehzad-in.voxelia",
     "productName": "Voxelia",
     "copyright": "Copyright (c) 2026 Sehzad",
     "files": [
